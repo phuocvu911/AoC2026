@@ -30,7 +30,7 @@ func main() {
 			}
 			maxK := min(rows-i-1, cols-j-1)
 			for k := 1; k <= maxK; k++ {
-				for l := 0; l <= cols; l++ {
+				for l := 0; l <= min(i, cols - 1 - j - k); l++ {
 					if isTree(i-l, j+k, lines) && isTree(i+k, j+l, lines) && isTree(i+k-l, j+k+l, lines) {
 						total++
 					}
