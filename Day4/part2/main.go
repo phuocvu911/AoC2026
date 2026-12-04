@@ -29,7 +29,7 @@ func main() {
 		ok := true
 
 		//check it perm has space for out barcode
-		for j := 0; j < len(barcode); j++ {
+		for j := range len(barcode) {
 			c := barcode[j]
 			if c == '?' {
 				continue
