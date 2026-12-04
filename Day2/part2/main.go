@@ -27,7 +27,7 @@ func main() {
 	}
 
 	counts := make(map[byte]int, len(sequence))
-	for i := 0; i < len(input); i++ {
+	for i := range len(input) {
 		if _, ok := positions[input[i]]; !ok {
 			log.Fatalf("input contains unsupported letter %q", input[i])
 		}
@@ -46,7 +46,7 @@ func main() {
 
 	current := 0 // Start at 'r'.
 	totalSteps := 0
-	for i := 0; i < len(input); i++ {
+	for i := range len(input) {
 		target := positions[input[i]]
 		steps := (target - current + len(sequence)) % len(sequence)
 		if steps == 0 {
