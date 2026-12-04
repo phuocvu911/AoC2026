@@ -11,7 +11,8 @@ The main goal is to solve all challenges in **Go**. I may try another language f
 | [Day 1](Day1/) | Complete | Complete |
 | [Day 2](Day2/) | Complete | Complete |
 | [Day 3](Day3/) | Complete | Complete |
-| Days 4–12 | — | — |
+| [Day 4](Day4/) | Complete | Complete |
+| Days 5–12 | — | — |
 
 > Progress is recorded manually and may lag behind the repository.
 
@@ -30,7 +31,7 @@ Puzzle solutions are organized by day. If a day has separate implementations, th
 
 ## Requirements
 
-- [Go](https://go.dev/dl/) 1.22 or newer
+- [Go](https://go.dev/dl/) 1.27.3
 
 The repository does not currently require external Go packages.
 
