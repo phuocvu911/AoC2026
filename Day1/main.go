@@ -45,7 +45,7 @@ func main() {
 	}
 
 	counts := make(map[int]int)
-	for _, tok := range strings.Fields(string(data)) {
+	for tok := range strings.FieldsSeq(string(data)) {
 		id, err := strconv.Atoi(tok)
 		if err != nil {
 			fmt.Fprintf(os.Stderr, "invalid ID %q: %v\n", tok, err)
