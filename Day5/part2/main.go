@@ -68,12 +68,12 @@ func parseButton(action string) (button, error) {
 func main() {
 	var buttons []button
 	for action := range strings.FieldsSeq(input) {
-		b, err := parseButton(action)
+		button, err := parseButton(action)
 		if err != nil {
 			fmt.Fprintln(os.Stderr, err)
 			os.Exit(1)
 		}
-		buttons = append(buttons, b)
+		buttons = append(buttons, button)
 	}
 
 	seen := make([]bool, maxValue+1)
