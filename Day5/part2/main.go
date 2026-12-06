@@ -14,7 +14,8 @@ var input = "[oct] [1->9] [9] [/3] [0->5] [*9] [bksp] [*7] [4]"
 type button func(v int64) int64
 
 func parseButton(action string) (button, error) {
-	action = strings.TrimSuffix(strings.TrimPrefix(action, "["), "]")
+	action = strings.TrimPrefix(action, "[")
+	action = strings.TrimSuffix(action, "]")
 
 	switch {
 	case action == "oct":
@@ -66,8 +67,8 @@ func parseButton(action string) (button, error) {
 
 func main() {
 	var buttons []button
-	for tok := range strings.FieldsSeq(input) {
-		b, err := parseButton(tok)
+	for action := range strings.FieldsSeq(input) {
+		b, err := parseButton(action)
 		if err != nil {
 			fmt.Fprintln(os.Stderr, err)
 			os.Exit(1)
