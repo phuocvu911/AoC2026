@@ -82,8 +82,8 @@ func main() {
 	for len(queue) > 0 {
 		v := queue[0]
 		queue = queue[1:]
-		for _, b := range buttons {
-			n := b(v)
+		for _, button := range buttons {
+			n := button(v)
 			if n > maxValue {
 				continue
 			}
