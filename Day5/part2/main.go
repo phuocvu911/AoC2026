@@ -81,17 +81,15 @@ func main() {
 	queue := []int64{0}
 
 	for len(queue) > 0 {
-		v := queue[0]
+		value := queue[0]
 		queue = queue[1:]
 		for _, button := range buttons {
-			n := button(v)
-			if n > maxValue {
+			n := button(value)
+			if n > maxValue || seen[n] {
 				continue
 			}
-			if !seen[n] {
-				queue = append(queue, n)
-				seen[n] = true
-			}
+			queue = append(queue, n)
+			seen[n] = true
 		}
 	}
 
