@@ -12,7 +12,7 @@ The main goal is to solve all challenges in **Go**. I may try another language f
 | [Day 2](Day2/) | Complete | Complete |
 | [Day 3](Day3/) | Complete | Complete |
 | [Day 4](Day4/) | Complete | Complete |
-| [Day 5](Day5/) | -| - |
+| [Day 5](Day5/) | Complete | Complete |
 | [Day 6](Day6/) | Complete | Complete |
 | Days 7–12 | — | — |
 
