@@ -15,7 +15,7 @@ The main goal is to solve all challenges in **Go**. I may try another language f
 | [Day 5](Day5/) | Complete | Complete |
 | [Day 6](Day6/) | Complete | Complete |
 | [Day 7](Day7/) | Complete | Complete |
-| [Day 8](Day8/) |  |  |
+| [Day 8](Day8/) | Complete | Complete |
 | Days 9–12 | — | — |
 
 > Progress is recorded manually and may lag behind the repository.
