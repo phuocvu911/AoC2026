@@ -3,9 +3,9 @@ package main
 import "fmt"
 
 const (
-	SEED = "abcde"
-	PS   = 60
-	PL   = 8
+	SEED = "fbgqtsvj"
+	PS   = 1387
+	PL   = 16
 )
 
 func main() {
@@ -17,6 +17,5 @@ func main() {
 		}
 		i++
 	}
-	fmt.Println(string(worker))
 	fmt.Println(string(worker[PS-1 : PS+PL-1]))
 }
